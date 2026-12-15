@@ -1,0 +1,10 @@
+{
+  "id": "hello-world",
+  "name": "Hello world",
+  "description": "The smallest extension: one page that says hello.",
+  "author": "Mosby",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "index.js",
+  "pages": [{ "id": "main", "label": "Hello world", "icon": "sparkles" }]
+}

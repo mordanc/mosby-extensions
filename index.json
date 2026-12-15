@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "extensions": [
+    {
+      "id": "hello-world",
+      "name": "Hello world",
+      "description": "The smallest extension: one page that says hello.",
+      "author": "Mosby",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "pages": [
+        {
+          "id": "main",
+          "label": "Hello world",
+          "icon": "sparkles"
+        }
+      ],
+      "themes": [],
+      "size": 757,
+      "files": [
+        {
+          "path": "index.js",
+          "size": 476
+        },
+        {
+          "path": "manifest.json",
+          "size": 281
+        }
+      ],
+      "hash": "73f8b0d8d55d3d56acad0c9cfd0503b8314799148700afd3b3fc3b99f785ac4e"
+    }
+  ]
+}
