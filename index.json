@@ -2,6 +2,38 @@
   "format": 1,
   "extensions": [
     {
+      "id": "dracula-inspired",
+      "name": "Dracula-inspired",
+      "description": "A dark theme in the colours of the Dracula color scheme (draculatheme.com, MIT, by Zeno Rocha). Not an official Dracula theme.",
+      "author": "Mosby, after the Dracula theme by Zeno Rocha and contributors",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "pages": [],
+      "themes": [
+        {
+          "id": "dracula-inspired",
+          "label": "Dracula-inspired",
+          "base": "dark"
+        }
+      ],
+      "size": 3789,
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1599
+        },
+        {
+          "path": "dracula-inspired.css",
+          "size": 1744
+        },
+        {
+          "path": "manifest.json",
+          "size": 446
+        }
+      ],
+      "hash": "fbdb1bb65d53fcc16623fadca9674781df577bcb2ebf26c2a4436be4439939ed"
+    },
+    {
       "id": "hello-world",
       "name": "Hello world",
       "description": "The smallest extension: one page that says hello.",

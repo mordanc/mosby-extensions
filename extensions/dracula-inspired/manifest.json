@@ -1,0 +1,9 @@
+{
+  "id": "dracula-inspired",
+  "name": "Dracula-inspired",
+  "description": "A dark theme in the colours of the Dracula color scheme (draculatheme.com, MIT, by Zeno Rocha). Not an official Dracula theme.",
+  "author": "Mosby, after the Dracula theme by Zeno Rocha and contributors",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "themes": [{ "id": "dracula-inspired", "label": "Dracula-inspired", "base": "dark", "css": "dracula-inspired.css" }]
+}
