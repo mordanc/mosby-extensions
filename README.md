@@ -8,6 +8,7 @@ What an extension is, its manifest and its `ctx` are covered in Mosby's extensio
 
 - `extensions/<id>/`: one extension, exactly as it's installed. Its `manifest.json`, its built entry file and anything else it ships, and nothing more.
 - `index.json`: every extension, written by `scripts/build-index.ts`. It's the one file Mosby fetches to list what's here, so the list needs none of the extensions' code.
+- `tests/<id>/`: an extension's tests and the files they use, such as a sample plan. Kept out of `extensions/`, so they aren't installed.
 - `scripts/build-index.ts`: checks each extension and writes `index.json`.
 - `.github/workflows/check.yml`: CI fails if an extension breaks a rule or `index.json` is stale.
 

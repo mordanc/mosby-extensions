@@ -1,0 +1,86 @@
+{
+  "type": "plan",
+  "title": "Dino Run: demo plan",
+  "nodes": [
+    {
+      "id": "scene",
+      "label": "Main scene and ground",
+      "details": "Create `scenes/main.tscn` with a `Node2D` root, a static ground strip along the bottom and a `Camera2D`.\n\nSet it as the main scene in **Project Settings › Application › Run**, so `godot --path .` opens it.",
+      "files": ["project.godot"],
+      "next": ["input"]
+    },
+    {
+      "id": "input",
+      "label": "Input actions",
+      "details": "Add the actions to the Input Map, never hard-coded keys:\n\n- `jump`: Space, Up, and a touch or click\n- `duck`: Down\n- `restart`: Enter or Space after a crash",
+      "files": ["project.godot"],
+      "next": ["player"]
+    },
+    {
+      "id": "player",
+      "label": "Player runs and jumps",
+      "details": "A `CharacterBody2D` that stays in place while the world scrolls past.\n\n1. Apply gravity every physics frame.\n2. On `jump` while on the floor, set an upward velocity.\n\nKeep the tuning values (*gravity*, *jump speed*) as `@export` variables.",
+      "submap": "plans/dino-run-demo-player.json",
+      "next": ["spawner", "duck"]
+    },
+    {
+      "id": "duck",
+      "label": "Ducking",
+      "optional": true,
+      "details": "While `duck` is held on the ground, swap to a lower collision shape. Pressing it in the air pulls the player down faster.",
+      "next": ["flyers"]
+    },
+    {
+      "id": "flyers",
+      "label": "Flying obstacles",
+      "optional": true,
+      "details": "Obstacles at head height that you can only pass by ducking. The spawner picks them only once the score is past a threshold.",
+      "next": ["collide"]
+    },
+    {
+      "id": "spawner",
+      "label": "Obstacles and spawner",
+      "details": "An obstacle scene (an `Area2D` with a sprite and a shape) that moves left at the world speed and frees itself off screen.\n\nA spawner with a `Timer` places the next one a random distance ahead.",
+      "next": ["graphics", "speedup"]
+    },
+    {
+      "id": "graphics",
+      "label": "Simple graphics",
+      "details": "Draw every character from plain rectangles, each in its own flat colour, with no image files:\n\n- **Player**: a rectangle the size of its collision shape.\n- **Obstacles**: one rectangle, or a few stacked.\n- **Flyers**, if they're in: a wide, short rectangle.\n- **Ground**: a long, thin rectangle along the bottom.\n\nNo animation: each character keeps one static drawing.",
+      "next": ["collide"]
+    },
+    {
+      "id": "speedup",
+      "label": "Speed rises over time",
+      "optional": true,
+      "details": "Raise the world speed a little every few seconds, up to a cap, and shorten the spawn gaps with it.",
+      "next": ["score"]
+    },
+    {
+      "id": "collide",
+      "label": "Hitting an obstacle ends the run",
+      "details": "The obstacle's `body_entered` signal stops the world, freezes the player and shows a *Game over* label.\n\nPut obstacles and the player on named collision layers in `project.godot`.",
+      "files": ["project.godot"],
+      "next": ["score", "sounds"]
+    },
+    {
+      "id": "sounds",
+      "label": "Sounds",
+      "optional": true,
+      "details": "Short original sounds for a jump, a crash and every hundred points. Made for this game, never taken from another one.",
+      "next": ["goal"]
+    },
+    {
+      "id": "score",
+      "label": "Score and best score",
+      "details": "The score counts up with distance and shows top right. The best score is kept for the session, and saved to `user://` if there's time.",
+      "next": ["goal"]
+    },
+    {
+      "id": "goal",
+      "label": "A run you can lose and restart",
+      "details": "## Done when\n\n- A run starts on launch and the player can jump over obstacles.\n- Hitting one ends the run and shows the score.\n- `restart` starts a fresh run with the score at zero.\n\nRun it with `godot --path .`.",
+      "files": ["project.godot"]
+    }
+  ]
+}

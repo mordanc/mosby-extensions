@@ -1,0 +1,10 @@
+{
+  "id": "plan-map",
+  "name": "Plan map",
+  "description": "Draws a plan, a JSON file in the project's plans/ folder, as a map of steps from start to goal, with optional branches, sub maps and steps you can mark complete.",
+  "author": "Mosby",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "entry": "index.js",
+  "pages": [{ "id": "main", "label": "Plans", "title": "Map of a plan in plans/", "icon": "map" }]
+}

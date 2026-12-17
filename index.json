@@ -60,6 +60,34 @@
         }
       ],
       "hash": "73f8b0d8d55d3d56acad0c9cfd0503b8314799148700afd3b3fc3b99f785ac4e"
+    },
+    {
+      "id": "plan-map",
+      "name": "Plan map",
+      "description": "Draws a plan, a JSON file in the project's plans/ folder, as a map of steps from start to goal, with optional branches, sub maps and steps you can mark complete.",
+      "author": "Mosby",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "pages": [
+        {
+          "id": "main",
+          "label": "Plans",
+          "icon": "map"
+        }
+      ],
+      "themes": [],
+      "size": 54721,
+      "files": [
+        {
+          "path": "index.js",
+          "size": 54309
+        },
+        {
+          "path": "manifest.json",
+          "size": 412
+        }
+      ],
+      "hash": "751b02f3c2d67b8b252e6464fadc690bdaa81c3b424c700047cf12d4854b55aa"
     }
   ]
 }

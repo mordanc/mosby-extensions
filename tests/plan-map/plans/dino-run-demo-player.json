@@ -1,0 +1,37 @@
+{
+  "type": "plan",
+  "title": "Demo: player runs and jumps",
+  "nodes": [
+    {
+      "id": "body",
+      "label": "Player scene",
+      "details": "Create `scenes/player.tscn` with a `CharacterBody2D` root, a `CollisionShape2D` and a `ColorRect` the same size as the shape.",
+      "next": ["gravity"]
+    },
+    {
+      "id": "gravity",
+      "label": "Gravity and floor",
+      "details": "Add gravity to the velocity every physics frame and call `move_and_slide()`, so the player lands on the ground and stays there.",
+      "next": ["jump", "tuning"]
+    },
+    {
+      "id": "tuning",
+      "label": "Tuning in the Inspector",
+      "optional": true,
+      "details": "Expose *gravity* and *jump speed* as `@export` variables so they can be tried while the game runs.",
+      "next": ["feel"]
+    },
+    {
+      "id": "jump",
+      "label": "Jump on the jump action",
+      "details": "On `jump` while `is_on_floor()`, set an upward velocity.",
+      "files": ["project.godot"],
+      "next": ["feel"]
+    },
+    {
+      "id": "feel",
+      "label": "A jump that clears an obstacle",
+      "details": "## Done when\n\n- The player stands on the ground at the start of a run.\n- Pressing `jump` lifts them high enough to clear one obstacle, and they land again."
+    }
+  ]
+}
