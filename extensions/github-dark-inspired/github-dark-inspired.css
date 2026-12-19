@@ -1,0 +1,62 @@
+/* GitHub Dark-inspired, a Mosby theme in the colours of the classic "GitHub
+ * Dark" VS Code theme.
+ *
+ * The palette is from Primer's GitHub VS Code theme
+ * (https://github.com/primer/github-vscode-theme), used under the MIT License:
+ * Copyright (c) 2020 Primer. The full license is in this folder's LICENSE file.
+ *
+ * GitHub is a trademark of GitHub, Inc. This is not an official GitHub theme,
+ * and is not affiliated with or endorsed by GitHub.
+ *
+ * Only the CSS variables Mosby's extension docs name for themes. --term-bg is
+ * left out: the terminals can't be coloured, so their surround stays Dark's. */
+:root[data-ext-theme="github-dark-inspired/github-dark-inspired"] {
+  /* Surfaces: the side bar's shade for the page, the editor's for panels, so
+     the code editor matches. The line is lighter than GitHub's #1b1f23, which
+     hardly shows round Mosby's cards. */
+  --bg: #1f2428;
+  --panel: #24292e;
+  --panel-2: #2f363d;
+  --line: #373e47;
+  --text: #e1e4e8;
+  --muted: #959da5;
+  --accent: #79b8ff;
+  --accent-ink: #1b1f23;
+
+  /* Statuses. */
+  --refine: #b392f0;
+  --prog: #2188ff;
+  --rft: #ffea7f;
+  --merge: #39c5cf;
+  --merge-ink: #1b1f23;
+  --pr: #f692ce;
+  --blocked: #f97583;
+  --done: #34d058;
+  --abandoned: #6a737d;
+
+  /* The code editor. */
+  --cm-keyword: #f97583;
+  --cm-string: #9ecbff;
+  --cm-comment: #6a737d;
+  --cm-number: #79b8ff;
+  --cm-type: #b392f0;
+  --cm-function: #b392f0;
+  --cm-property: #79b8ff;
+  --cm-selection: rgba(51, 146, 255, 0.27);
+  --cm-match: rgba(23, 229, 230, 0.2);
+  --cm-gutter: #444d56;
+  --cm-active-line: #2b3036;
+  --cm-added: #28a745;
+  --cm-modified: #2188ff;
+  --cm-deleted: #ea4a5a;
+
+  /* The Commit Graph's lanes. */
+  --lane-0: #2188ff;
+  --lane-1: #ffab70;
+  --lane-2: #34d058;
+  --lane-3: #b392f0;
+  --lane-4: #ea4a5a;
+  --lane-5: #39c5cf;
+  --lane-6: #ffea7f;
+  --lane-7: #f692ce;
+}

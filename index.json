@@ -34,6 +34,38 @@
       "hash": "fbdb1bb65d53fcc16623fadca9674781df577bcb2ebf26c2a4436be4439939ed"
     },
     {
+      "id": "github-dark-inspired",
+      "name": "GitHub Dark-inspired",
+      "description": "A dark theme in the colours of the GitHub Dark VS Code theme (MIT, by Primer). Not an official GitHub theme.",
+      "author": "Mosby, after the GitHub VS Code theme by Primer",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "pages": [],
+      "themes": [
+        {
+          "id": "github-dark-inspired",
+          "label": "GitHub Dark-inspired",
+          "base": "dark"
+        }
+      ],
+      "size": 3359,
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1063
+        },
+        {
+          "path": "github-dark-inspired.css",
+          "size": 1862
+        },
+        {
+          "path": "manifest.json",
+          "size": 434
+        }
+      ],
+      "hash": "4d3c27b6ba865cea1e1a1dcccbf3bded204965d65a9d8ae01d423a67ffcfbcff"
+    },
+    {
       "id": "hello-world",
       "name": "Hello world",
       "description": "The smallest extension: one page that says hello.",

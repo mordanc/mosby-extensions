@@ -1,0 +1,9 @@
+{
+  "id": "github-dark-inspired",
+  "name": "GitHub Dark-inspired",
+  "description": "A dark theme in the colours of the GitHub Dark VS Code theme (MIT, by Primer). Not an official GitHub theme.",
+  "author": "Mosby, after the GitHub VS Code theme by Primer",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "themes": [{ "id": "github-dark-inspired", "label": "GitHub Dark-inspired", "base": "dark", "css": "github-dark-inspired.css" }]
+}
